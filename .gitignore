@@ -1,29 +1,41 @@
-# Byte-compiled / cache files
-__pycache__/
-*.py[cod]
-*.egg-info/
-
-# Environments
-.venv/
-venv/
-env/
-.conda/
-
-# EEG data, derivatives & outputs
+# Data, derivatives & outputs
+data/raw/
+data/processed/
+results/*
+!results/figures/
+!results/figures/**
+figures/
+output/
+dashboard/**/data/
 *.fif
 *.npy
 *.npz
 *.csv
 *.arff
-results/
-figures/
-output/
 *.png
 *.jpg
 *.pdf
 
-# OS & editor artifacts
+# Python & environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.egg-info/
+.venv/
+venv/
+env/
+.conda/
+.ipynb_checkpoints/
+.env
+.env.*
+
+# OS & editors
 .DS_Store
 Thumbs.db
-.vscode/
+.vscode/*
+!.vscode/extensions.json
 .idea/
+
+# Dashboard data: participant-level, rebuilt by scripts (see dashboard/README.md)
+dashboard/**/data/

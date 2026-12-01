@@ -1,0 +1,35 @@
+# Data never enters git
+data/raw/
+data/processed/
+results/*
+!results/figures/
+!results/figures/**
+figures/
+output/
+*.fif
+*.npy
+*.npz
+*.csv
+*.arff
+dashboard/**/data/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+.conda/
+.ipynb_checkpoints/
+.env
+.env.*
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
