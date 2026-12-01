@@ -1,0 +1,29 @@
+# Byte-compiled / cache files
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Environments
+.venv/
+venv/
+env/
+.conda/
+
+# EEG data, derivatives & outputs
+*.fif
+*.npy
+*.npz
+*.csv
+*.arff
+results/
+figures/
+output/
+*.png
+*.jpg
+*.pdf
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
